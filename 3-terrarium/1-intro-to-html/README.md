@@ -5,7 +5,7 @@
 
 ## Pre-Lecture Quiz
 
-[Pre-lecture quiz](../../quiz-app/lesson3-pre-quiz.md)
+[Pre-lecture quiz](../../quiz-app/lesson3-pre-quiz.md)d
 
 
 > Check out video
